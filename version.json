@@ -1,13 +1,14 @@
 {
-  "latestVersionCode": 11,
-  "latestVersionName": "1.5.5",
+  "latestVersionCode": 12,
+  "latestVersionName": "1.5.6",
   "minimumVersionCode": 1,
-  "downloadUrl": "https://github.com/Abdo-waeer/skillio-releases/releases/download/v1.5.5/skillio-1.5.5-universal.apk",
-  "sizeBytes": 38036741,
-  "sha256": "0d6ef45d298d0fb8c7ba4e91fe0110cc564e11c828e6c6d142fab5f244d3f248",
+  "downloadUrl": "https://github.com/Abdo-waeer/skillio-releases/releases/download/v1.5.6/skillio-1.5.6-universal.apk",
+  "releaseUrl": "https://github.com/Abdo-waeer/skillio-releases/releases/tag/v1.5.6",
+  "sizeBytes": 37992049,
+  "sha256": "d024c41d6841f6089eb1d4fdbccb104e761ab7bc4a3db9f2583516dd651995cc",
   "changelog": {
-    "en": "Tapping a notification now opens the conversation it came from, for a swap chat or a support thread. Nothing sends notifications yet.",
-    "ar": "لما تدوس على إشعار بيفتح المحادثة اللي جه منها، سواء شات تبادل أو محادثة الدعم. لسه مفيش حاجة بتبعت إشعارات."
+    "en": "Updates moved into Settings: the installed version, the latest published version, and one tap to the download. Nothing about updating appears on the main screens any more.",
+    "ar": "التحديثات بقت في الإعدادات: النسخة المثبتة، وأحدث نسخة منشورة، ودوسة واحدة للتنزيل. مفيش أي حاجة عن التحديث على الشاشات الرئيسية خلاص."
   },
-  "publishedAt": "2026-12-29T15:16:56Z"
+  "publishedAt": "2026-12-29T19:19:26Z"
 }
