@@ -1,13 +1,13 @@
 {
-  "latestVersionCode": 9,
-  "latestVersionName": "1.5.3",
+  "latestVersionCode": 10,
+  "latestVersionName": "1.5.4",
   "minimumVersionCode": 1,
-  "downloadUrl": "https://github.com/Abdo-waeer/skillio-releases/releases/download/v1.5.3/skillio-1.5.3-universal.apk",
-  "sizeBytes": 37795611,
-  "sha256": "aac0df6a01822c8359c7e29a106234f26aeee9d0097b1cb4fc18b09a628f26b6",
+  "downloadUrl": "https://github.com/Abdo-waeer/skillio-releases/releases/download/v1.5.4/skillio-1.5.4-universal.apk",
+  "sizeBytes": 38031973,
+  "sha256": "c86dd5a85e1277a75842715aff48a451a29bf8a7c5acfc23508bc59b99fb4d69",
   "changelog": {
-    "en": "Shorter copy across the app: fewer lines that explained what the screen already said, and the lines that carry real information kept. Same reports, filter log, reminders, update card and one clear message per failure as 1.5.2.",
-    "ar": "نصوص أقصر في التطبيق كله: سطور أقل بتشرح اللي الشاشة بتقوله أصلاً، والسطور اللي فيها معلومة حقيقية فضلت. نفس البلاغات وسجل الفلتر والتذكيرات وكارت التحديث ورسالة واحدة واضحة لكل خطأ زي 1.5.2."
+    "en": "The app now registers this phone for notifications and keeps the token with the account, ready for a sender, and removes it on sign-out. Nothing sends notifications yet.",
+    "ar": "التطبيق بقى بيسجل الموبايل عشان الإشعارات وبيحفظ التوكن مع الحساب، جاهز لأي حد يبعت، وبيشيله لما تعمل خروج. لسه مفيش حاجة بتبعت إشعارات."
   },
-  "publishedAt": "2026-12-29T14:24:49Z"
+  "publishedAt": "2026-12-29T14:58:06Z"
 }
