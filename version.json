@@ -1,13 +1,13 @@
 {
-  "latestVersionCode": 8,
-  "latestVersionName": "1.5.2",
+  "latestVersionCode": 9,
+  "latestVersionName": "1.5.3",
   "minimumVersionCode": 1,
-  "downloadUrl": "https://github.com/Abdo-waeer/skillio-releases/releases/download/v1.5.2/skillio-1.5.2-universal.apk",
-  "sizeBytes": 37798367,
-  "sha256": "647d5b13e3e17795b39947043882d91b374673d6db02b7c1c98427a3ca1285ca",
+  "downloadUrl": "https://github.com/Abdo-waeer/skillio-releases/releases/download/v1.5.3/skillio-1.5.3-universal.apk",
+  "sizeBytes": 37795611,
+  "sha256": "aac0df6a01822c8359c7e29a106234f26aeee9d0097b1cb4fc18b09a628f26b6",
   "changelog": {
-    "en": "An email that already has an account now sends you straight to sign-in with the email filled in, each sign-up error says the one thing that helps, one message per failure, and the sign-up form scrolls so the keyboard cannot hide the fields.",
-    "ar": "لو الإيميل عنده حساب بالفعل، التطبيق بيوديك على تسجيل الدخول والإيميل مكتوب، وكل خطأ في إنشاء الحساب بيقول السبب الحقيقي، ورسالة واحدة لكل خطأ، وفورم إنشاء الحساب بيتحرك عشان الكيبورد ما يخبيش الخانات."
+    "en": "Shorter copy across the app: fewer lines that explained what the screen already said, and the lines that carry real information kept. Same reports, filter log, reminders, update card and one clear message per failure as 1.5.2.",
+    "ar": "نصوص أقصر في التطبيق كله: سطور أقل بتشرح اللي الشاشة بتقوله أصلاً، والسطور اللي فيها معلومة حقيقية فضلت. نفس البلاغات وسجل الفلتر والتذكيرات وكارت التحديث ورسالة واحدة واضحة لكل خطأ زي 1.5.2."
   },
-  "publishedAt": "2026-12-29T13:42:07Z"
+  "publishedAt": "2026-12-29T14:24:49Z"
 }
