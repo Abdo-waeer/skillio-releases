@@ -1,1 +1,13 @@
-{"latestVersionCode":5,"latestVersionName":"1.4.0","minimumVersionCode":1,"downloadUrl":"https://github.com/Abdo-waeer/skillio-releases/releases/download/v1.4.0/skillio-1.4.0-arm64.apk","sizeBytes":18862053,"sha256":"8bfb198c21a5ee96739f9742ca4aff654962082e42140ec14be0d8a5d094e555","changelog":{"en":"Send photos in chat, pick emoji, and update the app from inside the app.","ar":"ابعت صور في الشات، اختار إيموجي، وحدّث التطبيق من جوه التطبيق."},"publishedAt":"2026-12-29T07:32:00Z"}
+{
+  "latestVersionCode": 6,
+  "latestVersionName": "1.5.0",
+  "minimumVersionCode": 1,
+  "downloadUrl": "https://github.com/Abdo-waeer/skillio-releases/releases/download/v1.5.0/skillio-1.5.0-universal.apk",
+  "sizeBytes": 37757723,
+  "sha256": "207d679a489c4b1209fe5adfbb4914dd10aefaaa752c674012a263a96dd8f4ec",
+  "changelog": {
+    "en": "Report people and messages, a new admin reports tab with warn, suspend, ban and reinstate, reminders you can schedule, and screening that blocks clear violations. One universal file that installs on 32-bit phones too.",
+    "ar": "بلّغ عن أي شخص أو رسالة، وتبويب بلاغات جديد للأدمن فيه تحذير وإيقاف وحظر ورجوع، وتذكيرات بتظبطها، وفلتر بيمنع المخالفات الواضحة. ملف واحد بيتركب على الموبايلات 32-بت كمان."
+  },
+  "publishedAt": "2026-12-29T12:33:34Z"
+}
