@@ -1,13 +1,13 @@
 {
-  "latestVersionCode": 6,
-  "latestVersionName": "1.5.0",
+  "latestVersionCode": 7,
+  "latestVersionName": "1.5.1",
   "minimumVersionCode": 1,
-  "downloadUrl": "https://github.com/Abdo-waeer/skillio-releases/releases/download/v1.5.0/skillio-1.5.0-universal.apk",
-  "sizeBytes": 37757723,
-  "sha256": "207d679a489c4b1209fe5adfbb4914dd10aefaaa752c674012a263a96dd8f4ec",
+  "downloadUrl": "https://github.com/Abdo-waeer/skillio-releases/releases/download/v1.5.1/skillio-1.5.1-universal.apk",
+  "sizeBytes": 37798227,
+  "sha256": "e864eaf426cdb8e18558febe1885e5be32f5c5a104626d6dfa9fa61cd0b1770e",
   "changelog": {
-    "en": "Report people and messages, a new admin reports tab with warn, suspend, ban and reinstate, reminders you can schedule, and screening that blocks clear violations. One universal file that installs on 32-bit phones too.",
-    "ar": "بلّغ عن أي شخص أو رسالة، وتبويب بلاغات جديد للأدمن فيه تحذير وإيقاف وحظر ورجوع، وتذكيرات بتظبطها، وفلتر بيمنع المخالفات الواضحة. ملف واحد بيتركب على الموبايلات 32-بت كمان."
+    "en": "Reports with a reason and evidence, an admin reports tab with warn, suspend, ban and reinstate, flagged messages with a filter log for the admin, reminders, message screening, an update card at the top of the app, and fixed profile, admin and request-screen layouts. One universal file that installs on 32-bit phones too.",
+    "ar": "بلاغات بسبب ودليل، وتبويب بلاغات للأدمن فيه تحذير وإيقاف وحظر ورجوع، ورسائل معلّمة مع سجل للفلتر، وتذكيرات، وفلتر للرسائل، وكارت تحديث في أول التطبيق، وإصلاح لتصميم البروفايل وشاشة الأدمن وشاشة الطلب. ملف واحد بيتركب على الموبايلات 32-بت كمان."
   },
-  "publishedAt": "2026-12-29T12:33:34Z"
+  "publishedAt": "2026-12-29T13:19:11Z"
 }
