@@ -1,14 +1,14 @@
 {
-  "latestVersionCode": 13,
-  "latestVersionName": "1.5.7",
+  "latestVersionCode": 14,
+  "latestVersionName": "1.5.8",
   "minimumVersionCode": 1,
-  "downloadUrl": "https://github.com/Abdo-waeer/skillio-releases/releases/download/v1.5.7/skillio-1.5.7-universal.apk",
-  "releaseUrl": "https://github.com/Abdo-waeer/skillio-releases/releases/tag/v1.5.7",
-  "sizeBytes": 38001953,
-  "sha256": "748f29cfec7d08a614e18a8b70fa3b17ff8661a05d8a216a0cce1d905fc02ec7",
+  "downloadUrl": "https://github.com/Abdo-waeer/skillio-releases/releases/download/v1.5.8/skillio-1.5.8-universal.apk",
+  "releaseUrl": "https://github.com/Abdo-waeer/skillio-releases/releases/tag/v1.5.8",
+  "sizeBytes": 38002781,
+  "sha256": "4d24530b0f1a7295a06cb6f204660ba6c33f9d99e7accb3c5e8ebb5357c8badf",
   "changelog": {
-    "en": "Verification no longer blocks the app: a new account goes straight in with one line asking to verify. The app notices verification by itself, resend has a countdown, and seven auth bugs are fixed, including a sign-up that could fail after the account existed and a sign-out that kept the phone registered for notifications.",
-    "ar": "التأكيد مابقاش بيوقف التطبيق: الحساب الجديد بيدخل على طول مع سطر واحد بيطلب التأكيد. التطبيق بيلاحظ التأكيد لوحده، وإعادة الإرسال ليها عدّاد، و٧ مشاكل في تسجيل الدخول اتصلحت."
+    "en": "Sign-in no longer spins forever. When the account signs in but the profile read behind it hangs, the app opens instead of holding the screen, and every account button (sign in, sign up, reset password, resend verification) ends in a message and a retry within 20 seconds.",
+    "ar": "تسجيل الدخول ما بقاش يفضل بيلف. لو الحساب دخل لكن قراءة البروفايل علّقت، التطبيق بيفتح بدل ما يفضل واقف على الشاشة، وكل أزرار الحساب (دخول، إنشاء حساب، استعادة كلمة السر، إعادة إرسال التحقق) بتنتهي برسالة وإعادة محاولة خلال ٢٠ ثانية."
   },
-  "publishedAt": "2026-12-29T20:44:21Z"
+  "publishedAt": "2026-12-29T22:11:35Z"
 }
