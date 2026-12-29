@@ -1,13 +1,13 @@
 {
-  "latestVersionCode": 10,
-  "latestVersionName": "1.5.4",
+  "latestVersionCode": 11,
+  "latestVersionName": "1.5.5",
   "minimumVersionCode": 1,
-  "downloadUrl": "https://github.com/Abdo-waeer/skillio-releases/releases/download/v1.5.4/skillio-1.5.4-universal.apk",
-  "sizeBytes": 38031973,
-  "sha256": "c86dd5a85e1277a75842715aff48a451a29bf8a7c5acfc23508bc59b99fb4d69",
+  "downloadUrl": "https://github.com/Abdo-waeer/skillio-releases/releases/download/v1.5.5/skillio-1.5.5-universal.apk",
+  "sizeBytes": 38036741,
+  "sha256": "0d6ef45d298d0fb8c7ba4e91fe0110cc564e11c828e6c6d142fab5f244d3f248",
   "changelog": {
-    "en": "The app now registers this phone for notifications and keeps the token with the account, ready for a sender, and removes it on sign-out. Nothing sends notifications yet.",
-    "ar": "التطبيق بقى بيسجل الموبايل عشان الإشعارات وبيحفظ التوكن مع الحساب، جاهز لأي حد يبعت، وبيشيله لما تعمل خروج. لسه مفيش حاجة بتبعت إشعارات."
+    "en": "Tapping a notification now opens the conversation it came from, for a swap chat or a support thread. Nothing sends notifications yet.",
+    "ar": "لما تدوس على إشعار بيفتح المحادثة اللي جه منها، سواء شات تبادل أو محادثة الدعم. لسه مفيش حاجة بتبعت إشعارات."
   },
-  "publishedAt": "2026-12-29T14:58:06Z"
+  "publishedAt": "2026-12-29T15:16:56Z"
 }
