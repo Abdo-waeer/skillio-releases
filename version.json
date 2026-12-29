@@ -1,14 +1,14 @@
 {
-  "latestVersionCode": 12,
-  "latestVersionName": "1.5.6",
+  "latestVersionCode": 13,
+  "latestVersionName": "1.5.7",
   "minimumVersionCode": 1,
-  "downloadUrl": "https://github.com/Abdo-waeer/skillio-releases/releases/download/v1.5.6/skillio-1.5.6-universal.apk",
-  "releaseUrl": "https://github.com/Abdo-waeer/skillio-releases/releases/tag/v1.5.6",
-  "sizeBytes": 37992049,
-  "sha256": "d024c41d6841f6089eb1d4fdbccb104e761ab7bc4a3db9f2583516dd651995cc",
+  "downloadUrl": "https://github.com/Abdo-waeer/skillio-releases/releases/download/v1.5.7/skillio-1.5.7-universal.apk",
+  "releaseUrl": "https://github.com/Abdo-waeer/skillio-releases/releases/tag/v1.5.7",
+  "sizeBytes": 38001953,
+  "sha256": "748f29cfec7d08a614e18a8b70fa3b17ff8661a05d8a216a0cce1d905fc02ec7",
   "changelog": {
-    "en": "Updates moved into Settings: the installed version, the latest published version, and one tap to the download. Nothing about updating appears on the main screens any more.",
-    "ar": "التحديثات بقت في الإعدادات: النسخة المثبتة، وأحدث نسخة منشورة، ودوسة واحدة للتنزيل. مفيش أي حاجة عن التحديث على الشاشات الرئيسية خلاص."
+    "en": "Verification no longer blocks the app: a new account goes straight in with one line asking to verify. The app notices verification by itself, resend has a countdown, and seven auth bugs are fixed, including a sign-up that could fail after the account existed and a sign-out that kept the phone registered for notifications.",
+    "ar": "التأكيد مابقاش بيوقف التطبيق: الحساب الجديد بيدخل على طول مع سطر واحد بيطلب التأكيد. التطبيق بيلاحظ التأكيد لوحده، وإعادة الإرسال ليها عدّاد، و٧ مشاكل في تسجيل الدخول اتصلحت."
   },
-  "publishedAt": "2026-12-29T19:19:26Z"
+  "publishedAt": "2026-12-29T20:44:21Z"
 }
