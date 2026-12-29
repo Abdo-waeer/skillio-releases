@@ -1,13 +1,13 @@
 {
-  "latestVersionCode": 7,
-  "latestVersionName": "1.5.1",
+  "latestVersionCode": 8,
+  "latestVersionName": "1.5.2",
   "minimumVersionCode": 1,
-  "downloadUrl": "https://github.com/Abdo-waeer/skillio-releases/releases/download/v1.5.1/skillio-1.5.1-universal.apk",
-  "sizeBytes": 37798227,
-  "sha256": "e864eaf426cdb8e18558febe1885e5be32f5c5a104626d6dfa9fa61cd0b1770e",
+  "downloadUrl": "https://github.com/Abdo-waeer/skillio-releases/releases/download/v1.5.2/skillio-1.5.2-universal.apk",
+  "sizeBytes": 37798367,
+  "sha256": "647d5b13e3e17795b39947043882d91b374673d6db02b7c1c98427a3ca1285ca",
   "changelog": {
-    "en": "Reports with a reason and evidence, an admin reports tab with warn, suspend, ban and reinstate, flagged messages with a filter log for the admin, reminders, message screening, an update card at the top of the app, and fixed profile, admin and request-screen layouts. One universal file that installs on 32-bit phones too.",
-    "ar": "بلاغات بسبب ودليل، وتبويب بلاغات للأدمن فيه تحذير وإيقاف وحظر ورجوع، ورسائل معلّمة مع سجل للفلتر، وتذكيرات، وفلتر للرسائل، وكارت تحديث في أول التطبيق، وإصلاح لتصميم البروفايل وشاشة الأدمن وشاشة الطلب. ملف واحد بيتركب على الموبايلات 32-بت كمان."
+    "en": "An email that already has an account now sends you straight to sign-in with the email filled in, each sign-up error says the one thing that helps, one message per failure, and the sign-up form scrolls so the keyboard cannot hide the fields.",
+    "ar": "لو الإيميل عنده حساب بالفعل، التطبيق بيوديك على تسجيل الدخول والإيميل مكتوب، وكل خطأ في إنشاء الحساب بيقول السبب الحقيقي، ورسالة واحدة لكل خطأ، وفورم إنشاء الحساب بيتحرك عشان الكيبورد ما يخبيش الخانات."
   },
-  "publishedAt": "2026-12-29T13:19:11Z"
+  "publishedAt": "2026-12-29T13:42:07Z"
 }
